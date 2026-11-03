@@ -45,7 +45,7 @@ Enforce rules and punish violations.
 | [`/escalation`](https://aegisdeno.fly.dev/commands#cmd-escalation) | Configure automatic escalation actions when users hit warning thresholds.<br>Subcommands: `status`, `toggle`, `add`, `remove`, `clear`, `expiry` | Manage Server | — |
 | [`/infractions`](https://aegisdeno.fly.dev/commands#cmd-infractions) | View the complete moderation record for a member. | Moderate Members | — |
 | [`/kick`](https://aegisdeno.fly.dev/commands#cmd-kick) | Kick a member from the server with confirmation. | Kick Members | Kick Members |
-| [`/lock`](https://aegisdeno.fly.dev/commands#cmd-lock) | Lock or unlock channels to control @everyone message permissions.<br>Subcommands: `channel`, `category`, `unlock`, `server`, `status` | Manage Channels | Manage Channels |
+| [`/lock`](https://aegisdeno.fly.dev/commands#cmd-lock) | Lock or unlock channels to control @everyone message permissions.<br>Subcommands: `channel`, `category`, `unlock`, `server`, `status` | Manage Channels | Manage Roles |
 | [`/modhistory`](https://aegisdeno.fly.dev/commands#cmd-modhistory) | View paginated moderation case history for a user. | Moderate Members | — |
 | [`/modreport`](https://aegisdeno.fly.dev/commands#cmd-modreport) | Generate an interactive moderation digest with analytics, top offenders, and AutoMod trends. | Moderate Members | — |
 | [`/modstats`](https://aegisdeno.fly.dev/commands#cmd-modstats) | View an interactive moderation activity dashboard for this server. | Moderate Members | — |
